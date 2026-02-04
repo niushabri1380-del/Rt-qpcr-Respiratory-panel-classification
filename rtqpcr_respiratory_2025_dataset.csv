@@ -1,0 +1,201 @@
+Patient_ID,Run_Date,Sample_Type,Assay,Gold_Standard_Status,Ct_Value,Detected,Ct_filled,y
+PT0001,2024-06-07,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,20.06553329396766,True,20.06553329396766,1
+PT0002,2024-05-22,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,26.71786305357822,True,26.71786305357822,1
+PT0003,2024-04-12,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,30.66761487274994,True,30.66761487274994,1
+PT0004,2024-06-13,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0005,2024-10-04,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,25.53007532596903,True,25.53007532596903,1
+PT0006,2024-06-20,Saliva,RT-qPCR Assay A (N gene),Positive,25.39538733302425,True,25.39538733302425,1
+PT0007,2024-08-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,39.66621151827455,True,39.66621151827455,0
+PT0008,2024-07-25,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0009,2024-05-27,Oropharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0010,2024-07-24,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0011,2024-09-26,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,31.72672840470301,True,31.72672840470301,1
+PT0012,2024-07-24,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0013,2024-04-30,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,27.1510871118994,True,27.1510871118994,1
+PT0014,2024-04-26,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,29.03031844654599,True,29.03031844654599,1
+PT0015,2024-06-28,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0016,2024-06-13,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0017,2024-04-25,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0018,2024-08-11,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0019,2024-09-19,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,37.45190035826104,True,37.45190035826104,0
+PT0020,2024-08-29,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0021,2024-04-16,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,29.28069499190005,True,29.28069499190005,1
+PT0022,2024-09-27,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,28.57504282877147,True,28.57504282877147,1
+PT0023,2024-08-15,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,29.84293585143012,True,29.84293585143012,1
+PT0024,2024-08-01,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,37.8352294316471,True,37.8352294316471,0
+PT0025,2024-06-30,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,24.04443741591668,True,24.04443741591668,1
+PT0026,2024-09-01,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,32.86708783733344,True,32.86708783733344,1
+PT0027,2024-08-24,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,31.66551224868778,True,31.66551224868778,1
+PT0028,2024-09-26,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,23.99862550951174,True,23.99862550951174,1
+PT0029,2024-05-02,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,33.34593377122219,True,33.34593377122219,1
+PT0030,2024-03-09,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,19.7001929375336,True,19.7001929375336,1
+PT0031,2024-03-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,38.00002186011157,True,38.00002186011157,1
+PT0032,2024-09-23,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0033,2024-04-21,Saliva,RT-qPCR Assay A (N gene),Positive,34.44182415248158,True,34.44182415248158,1
+PT0034,2024-10-03,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0035,2024-03-17,Oropharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0036,2024-08-21,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,30.54785972629549,True,30.54785972629549,1
+PT0037,2024-04-30,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,34.13567983764158,True,34.13567983764158,1
+PT0038,2024-04-27,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,33.32487613100529,True,33.32487613100529,1
+PT0039,2024-03-07,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Positive,29.3687075815363,True,29.3687075815363,1
+PT0040,2024-03-29,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,29.41136870454364,True,29.41136870454364,1
+PT0041,2024-05-03,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,28.91412000542141,True,28.91412000542141,1
+PT0042,2024-03-03,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,28.05503793777843,True,28.05503793777843,1
+PT0043,2024-06-23,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0044,2024-03-08,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,24.22056904951457,True,24.22056904951457,1
+PT0045,2024-08-05,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0046,2024-04-13,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,28.30693762524155,True,28.30693762524155,1
+PT0047,2024-06-01,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Positive,27.52084217961102,True,27.52084217961102,1
+PT0048,2024-04-07,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,29.42433424035735,True,29.42433424035735,1
+PT0049,2024-10-02,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0050,2024-05-02,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,31.87202273519213,True,31.87202273519213,1
+PT0051,2024-09-26,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,26.30442529293898,True,26.30442529293898,1
+PT0052,2024-09-21,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,37.08833746740546,True,37.08833746740546,0
+PT0053,2024-06-19,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0054,2024-06-15,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0055,2024-07-17,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,34.6541406634872,True,34.6541406634872,1
+PT0056,2024-05-19,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0057,2024-07-05,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0058,2024-03-29,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,27.03100620669072,True,27.03100620669072,1
+PT0059,2024-10-03,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0060,2024-09-24,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,35.19819330691173,True,35.19819330691173,1
+PT0061,2024-03-10,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0062,2024-08-15,Saliva,RT-qPCR Assay A (N gene),Positive,22.2307240991153,True,22.2307240991153,1
+PT0063,2024-06-04,Saliva,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0064,2024-09-02,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,37.20166169763409,True,37.20166169763409,0
+PT0065,2024-09-12,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,24.53652395892998,True,24.53652395892998,1
+PT0066,2024-09-19,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0067,2024-07-04,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,19.05464106670161,True,19.05464106670161,1
+PT0068,2024-05-18,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0069,2024-06-14,Saliva,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0070,2024-05-07,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,26.34903815239016,True,26.34903815239016,1
+PT0071,2024-04-11,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0072,2024-09-30,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,32.76419083150406,True,32.76419083150406,1
+PT0073,2024-09-21,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,39.01995457212374,True,39.01995457212374,0
+PT0074,2024-04-28,Saliva,RT-qPCR Assay B (RdRp),Negative,36.99263234057656,True,36.99263234057656,0
+PT0075,2024-05-22,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0076,2024-04-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0077,2024-04-13,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,30.82182485248195,True,30.82182485248195,1
+PT0078,2024-06-06,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0079,2024-08-30,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,27.02288754806181,True,27.02288754806181,1
+PT0080,2024-09-06,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0081,2024-09-26,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,20.62149416171365,True,20.62149416171365,1
+PT0082,2024-04-22,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0083,2024-04-28,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0084,2024-06-16,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,29.49621625520766,True,29.49621625520766,1
+PT0085,2024-08-24,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,21.85993250705704,True,21.85993250705704,1
+PT0086,2024-05-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,23.75817768679886,True,23.75817768679886,1
+PT0087,2024-04-10,Saliva,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0088,2024-09-29,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0089,2024-09-06,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,29.86490504406811,True,29.86490504406811,1
+PT0090,2024-06-30,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,38.54274856893624,True,38.54274856893624,0
+PT0091,2024-06-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0092,2024-03-22,Saliva,RT-qPCR Assay A (N gene),Positive,26.98265526685053,True,26.98265526685053,1
+PT0093,2024-05-30,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0094,2024-09-18,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,30.37361823599142,True,30.37361823599142,1
+PT0095,2024-08-21,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0096,2024-03-24,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0097,2024-04-30,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,25.93969389992514,True,25.93969389992514,1
+PT0098,2024-04-27,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0099,2024-08-29,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0100,2024-03-18,Saliva,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0101,2024-10-02,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,23.28994946215691,True,23.28994946215691,1
+PT0102,2024-08-02,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0103,2024-08-13,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0104,2024-05-31,Saliva,RT-qPCR Assay A (N gene),Positive,25.50556225784084,True,25.50556225784084,1
+PT0105,2024-05-02,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,25.866057231113,True,25.866057231113,1
+PT0106,2024-06-04,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,27.04506267099386,True,27.04506267099386,1
+PT0107,2024-10-02,Saliva,RT-qPCR Assay A (N gene),Negative,39.48941498702347,True,39.48941498702347,0
+PT0108,2024-04-24,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0109,2024-07-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0110,2024-09-08,Saliva,RT-qPCR Assay A (N gene),Positive,30.85249624162361,True,30.85249624162361,1
+PT0111,2024-06-11,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0112,2024-09-06,Saliva,RT-qPCR Assay A (N gene),Positive,26.40824605955936,True,26.40824605955936,1
+PT0113,2024-06-06,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0114,2024-04-24,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0115,2024-05-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,24.82456705620559,True,24.82456705620559,1
+PT0116,2024-04-02,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,37.10269745799668,True,37.10269745799668,0
+PT0117,2024-05-15,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0118,2024-04-09,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0119,2024-09-14,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0120,2024-09-11,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,32.41877230906665,True,32.41877230906665,1
+PT0121,2024-07-01,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0122,2024-07-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,28.47129742635623,True,28.47129742635623,1
+PT0123,2024-08-28,Saliva,RT-qPCR Assay B (RdRp),Negative,37.35949071654765,True,37.35949071654765,0
+PT0124,2024-05-19,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,39.35300396385941,True,39.35300396385941,0
+PT0125,2024-04-15,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,25.55858573235975,True,25.55858573235975,1
+PT0126,2024-07-25,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,28.27578496160304,True,28.27578496160304,1
+PT0127,2024-07-09,Oropharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0128,2024-07-31,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,26.08819807898698,True,26.08819807898698,1
+PT0129,2024-03-20,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,31.44251832230565,True,31.44251832230565,1
+PT0130,2024-08-10,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0131,2024-04-05,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0132,2024-09-06,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0133,2024-05-07,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,29.34814848524392,True,29.34814848524392,1
+PT0134,2024-04-01,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,24.23830976181891,True,24.23830976181891,1
+PT0135,2024-04-08,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0136,2024-06-09,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,23.6808831095654,True,23.6808831095654,1
+PT0137,2024-09-21,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0138,2024-07-20,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0139,2024-09-12,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,26.24100583158047,True,26.24100583158047,1
+PT0140,2024-04-21,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,23.43149570164608,True,23.43149570164608,1
+PT0141,2024-03-25,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0142,2024-09-12,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0143,2024-03-12,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0144,2024-09-12,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0145,2024-03-07,Saliva,RT-qPCR Assay B (RdRp),Positive,22.53959590617595,True,22.53959590617595,1
+PT0146,2024-08-10,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,28.09077436044799,True,28.09077436044799,1
+PT0147,2024-05-09,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Positive,26.011464568117,True,26.011464568117,1
+PT0148,2024-08-22,Saliva,RT-qPCR Assay A (N gene),Negative,37.92194072956836,True,37.92194072956836,0
+PT0149,2024-03-06,Saliva,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0150,2024-08-14,Oropharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0151,2024-08-23,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0152,2024-10-03,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,29.77879087553093,True,29.77879087553093,1
+PT0153,2024-10-04,Saliva,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0154,2024-07-15,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,23.69842358789047,True,23.69842358789047,1
+PT0155,2024-08-04,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,30.85278220922844,True,30.85278220922844,1
+PT0156,2024-09-19,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,37.0563196939186,True,37.0563196939186,1
+PT0157,2024-05-14,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0158,2024-04-09,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,33.10313005869455,True,33.10313005869455,1
+PT0159,2024-03-20,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0160,2024-07-24,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,30.16771696069004,True,30.16771696069004,1
+PT0161,2024-09-18,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0162,2024-09-04,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,28.17411210910117,True,28.17411210910117,1
+PT0163,2024-06-19,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0164,2024-09-14,Oropharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0165,2024-03-14,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0166,2024-06-11,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0167,2024-03-08,Oropharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0168,2024-03-31,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,24.2857942796032,True,24.2857942796032,1
+PT0169,2024-06-24,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0170,2024-06-02,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0171,2024-03-24,Saliva,RT-qPCR Assay A (N gene),Positive,29.2475560374401,True,29.2475560374401,1
+PT0172,2024-03-27,Saliva,RT-qPCR Assay A (N gene),Positive,29.49387138543756,True,29.49387138543756,1
+PT0173,2024-03-31,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0174,2024-06-02,Saliva,RT-qPCR Assay A (N gene),Positive,26.9520101049291,True,26.9520101049291,1
+PT0175,2024-08-02,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0176,2024-04-09,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,32.04221941894826,True,32.04221941894826,1
+PT0177,2024-04-17,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0178,2024-05-28,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0179,2024-03-13,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,25.24953586927989,True,25.24953586927989,1
+PT0180,2024-06-17,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0181,2024-04-25,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Positive,19.72409626627106,True,19.72409626627106,1
+PT0182,2024-05-14,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,19.00171811214002,True,19.00171811214002,1
+PT0183,2024-04-20,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,36.29109060950245,True,36.29109060950245,0
+PT0184,2024-08-02,Saliva,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0185,2024-03-26,Saliva,RT-qPCR Assay A (N gene),Positive,28.23573501514572,True,28.23573501514572,1
+PT0186,2024-06-13,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0187,2024-03-04,Saliva,RT-qPCR Assay B (RdRp),Positive,31.5817067112854,True,31.5817067112854,1
+PT0188,2024-07-01,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0189,2024-07-23,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0190,2024-05-18,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,37.34154029092725,True,37.34154029092725,0
+PT0191,2024-09-29,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0192,2024-05-11,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0193,2024-04-28,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,26.88197457356596,True,26.88197457356596,1
+PT0194,2024-07-09,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0195,2024-03-03,Oropharyngeal swab,RT-qPCR Assay B (RdRp),Negative,,False,40.0,0
+PT0196,2024-08-06,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,25.18651686610773,True,25.18651686610773,1
+PT0197,2024-09-08,Nasopharyngeal swab,RT-qPCR Assay B (RdRp),Positive,34.13975313663792,True,34.13975313663792,1
+PT0198,2024-06-22,Nasopharyngeal swab,RT-qPCR Assay A (N gene),Negative,,False,40.0,0
+PT0199,2024-06-11,Oropharyngeal swab,RT-qPCR Assay A (N gene),Positive,28.75789073156893,True,28.75789073156893,1
+PT0200,2024-10-01,Saliva,RT-qPCR Assay A (N gene),Positive,30.983232922586,True,30.983232922586,1

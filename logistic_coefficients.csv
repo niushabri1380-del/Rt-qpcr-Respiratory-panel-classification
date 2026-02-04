@@ -1,0 +1,9 @@
+feature,coef
+cat__Detected_True,1.2001524345608285
+cat__Sample_Type_Oropharyngeal swab,0.2762178048076318
+cat__Assay_RT-qPCR Assay B (RdRp),0.21524356648077644
+cat__Sample_Type_Nasopharyngeal swab,0.04109031393611568
+cat__Assay_RT-qPCR Assay A (N gene),-0.2051826177789805
+cat__Sample_Type_Saliva,-0.30724717004195157
+cat__Detected_False,-1.1900914858590326
+num__Ct_filled,-3.489351154443451
